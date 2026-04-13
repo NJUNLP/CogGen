@@ -1,0 +1,269 @@
+{
+  "dataset": "OWID",
+  "description": "Research topics from Our World in Data articles, used as queries for deep research report generation benchmark",
+  "splits": {
+    "main": {
+      "description": "40 OWID topics used in the main evaluation",
+      "count": 40,
+      "queries": [
+        {
+          "id": "owid_main_001",
+          "query": "Large amounts of antibiotics are used in livestock, but several countries have shown this doesn’t have to be the case Overuse is a risk for antibiotic resistance, but there are ways to reduce it.",
+          "source_report_id": "owid_2024-12-09_Large_amounts_of_antibiotics_are_used_in_livestock"
+        },
+        {
+          "id": "owid_main_002",
+          "query": "The Spanish flu: the global impact of the largest influenza pandemic in history The Spanish flu pandemic had a devastating impact on the global population.",
+          "source_report_id": "owid_2020-03-04_The_Spanish_flu_the_global_impact_of_the_largest_"
+        },
+        {
+          "id": "owid_main_003",
+          "query": "Is organic really better for the environment than conventional agriculture? Depending on the measure, organic farming can sometimes have higher environmental impacts than conventional farming.",
+          "source_report_id": "owid_2017-10-19_Is_organic_really_better_for_the_environment_than_"
+        },
+        {
+          "id": "owid_main_004",
+          "query": "Smoking: How large of a global problem is it? And how can we make progress against it? Every year, around eight million people die prematurely as a result of smoking. But there are things we can do to prevent this.",
+          "source_report_id": "owid_2021-07-14_Smoking_How_large_of_a_global_problem_is_it_And_"
+        },
+        {
+          "id": "owid_main_005",
+          "query": "Wild mammals have declined by 85% since the rise of humans, but there is a possible future where they flourish Wild mammal biomass has declined by 85% since the rise of humans. But we can turn things around by reducing the amount of land we use for agriculture.",
+          "source_report_id": "owid_2021-04-20_Wild_mammals_have_declined_by_85%_since_the_rise_o"
+        },
+        {
+          "id": "owid_main_006",
+          "query": "How epidemiological models of COVID-19 help us estimate the true number of infections We know that confirmed COVID-19 cases are only a fraction of true infections. How small a fraction though?",
+          "source_report_id": "owid_2020-08-24_How_epidemiological_models_of_COVID-19_help_us_est"
+        },
+        {
+          "id": "owid_main_007",
+          "query": "What are the safest and cleanest sources of energy? Fossil fuels are the dirtiest and most dangerous energy sources, while nuclear and modern renewable energy sources are vastly safer and cleaner.",
+          "source_report_id": "owid_2020-02-10_What_are_the_safest_and_cleanest_sources_of_energy"
+        },
+        {
+          "id": "owid_main_008",
+          "query": "What are international dollars? International dollars are used to compare incomes and purchasing power across countries and over time. Here, we explain how they’re calculated and why they’re used.",
+          "source_report_id": "owid_2025-05-26_What_are_international_dollars_International_doll"
+        },
+        {
+          "id": "owid_main_009",
+          "query": "Trachoma: how a common cause of blindness can be prevented worldwide The world has seen a large decline in trachoma, but millions are still at risk. How can we make more progress against it?",
+          "source_report_id": "owid_2024-06-17_Trachoma_how_a_common_cause_of_blindness_can_be_p"
+        },
+        {
+          "id": "owid_main_010",
+          "query": "Mortality in the past: every second child died The chances that a newborn survives childhood have increased from 50% to 96% globally. How do we know about the mortality of children in the past? And what can we learn from it for our future?",
+          "source_report_id": "owid_2023-04-11_Mortality_in_the_past_every_second_child_died_The"
+        },
+        {
+          "id": "owid_main_011",
+          "query": "Are emerging economies deindustrializing too quickly? As today’s developed countries grew richer, they experienced a process of “structural transformation”. Are developing countries following a similar process?",
+          "source_report_id": "owid_2017-10-30_Are_emerging_economies_deindustrializing_too_quick"
+        },
+        {
+          "id": "owid_main_012",
+          "query": "How Wolbachia bacteria could help us tackle some of the world’s most neglected tropical diseases A common bacterium can dramatically reduce the spread of dengue fever and other tropical diseases.",
+          "source_report_id": "owid_2025-09-22_How_Wolbachia_bacteria_could_help_us_tackle_some_o"
+        },
+        {
+          "id": "owid_main_013",
+          "query": "What are the carbon opportunity costs of our food? What are the carbon opportunity costs of our diet? How much carbon could we store by regrowing forests and wild habitats on existing farmland?",
+          "source_report_id": "owid_2021-03-19_What_are_the_carbon_opportunity_costs_of_our_food"
+        },
+        {
+          "id": "owid_main_014",
+          "query": "Where does the plastic in our oceans come from? Which countries and rivers emit the most plastic to the ocean? What does this mean for solutions to tackle plastic pollution?",
+          "source_report_id": "owid_2021-05-01_Where_does_the_plastic_in_our_oceans_come_from_Wh"
+        },
+        {
+          "id": "owid_main_015",
+          "query": "What were the death tolls from pandemics in history? Pandemics have killed millions of people throughout history. How many deaths were caused by different pandemics, and how have researchers estimated their death tolls?",
+          "source_report_id": "owid_2023-12-07_What_were_the_death_tolls_from_pandemics_in_histor"
+        },
+        {
+          "id": "owid_main_016",
+          "query": "Billions of people suffer from anemia, but there are cheap ways to reduce this In some countries, most children and pregnant women are anemic. There are low-cost ways to tackle this.",
+          "source_report_id": "owid_2024-11-25_Billions_of_people_suffer_from_anemia,_but_there_a"
+        },
+        {
+          "id": "owid_main_017",
+          "query": "How can the world reduce deaths from extreme heat? The world will need to adapt to increased temperatures. What can societies do to save lives?",
+          "source_report_id": "owid_2024-07-22_How_can_the_world_reduce_deaths_from_extreme_heat"
+        },
+        {
+          "id": "owid_main_018",
+          "query": "Global poverty in an unequal world: Who is considered poor in a rich country? And what does this mean for our understanding of global poverty? What would global poverty look like if we rely on the notions of poverty in countries like Denmark, the US, or Germany? And why does this matter?",
+          "source_report_id": "owid_2021-03-05_Global_poverty_in_an_unequal_world_Who_is_conside"
+        },
+        {
+          "id": "owid_main_019",
+          "query": "Where in the world are babies at the lowest risk of dying? It’s difficult to compare countries because they don’t always measure infant mortality in the same way.",
+          "source_report_id": "owid_2025-05-12_Where_in_the_world_are_babies_at_the_lowest_risk_o"
+        },
+        {
+          "id": "owid_main_020",
+          "query": "AI timelines: What do experts in artificial intelligence expect for the future? Many believe there is a real chance that human-level AI will be developed within the next decades, and some believe that it will exist much sooner.",
+          "source_report_id": "owid_2023-02-07_AI_timelines_What_do_experts_in_artificial_intell"
+        },
+        {
+          "id": "owid_main_021",
+          "query": "Death rates from cardiovascular disease have fallen dramatically — what were the breakthroughs behind this? Over a century of progress in surgery, drugs, prevention, and emergency response has driven down death rates from heart disease and stroke.",
+          "source_report_id": "owid_2025-08-04_Death_rates_from_cardiovascular_disease_have_falle"
+        },
+        {
+          "id": "owid_main_022",
+          "query": "Bans on highly toxic pesticides could be an effective way to save lives from suicide Pesticide poisoning is a common method of suicide in many low- to middle-income countries. Banning highly toxic pesticides and substituting them with less fatal ones can save lives.",
+          "source_report_id": "owid_2025-09-01_Bans_on_highly_toxic_pesticides_could_be_an_effect"
+        },
+        {
+          "id": "owid_main_023",
+          "query": "The short history of global living conditions and why it matters that we know it Very few think the world is making progress. In this article, we look at the history of global living conditions and show that the world has made immense progress in important aspects.",
+          "source_report_id": "owid_2016-12-14_The_short_history_of_global_living_conditions_and_"
+        },
+        {
+          "id": "owid_main_024",
+          "query": "The world’s energy problem The world faces two energy problems: most of our energy still produces greenhouse gas emissions, and hundreds of millions lack access to energy.",
+          "source_report_id": "owid_2020-12-10_The_world’s_energy_problem_The_world_faces_two_ene"
+        },
+        {
+          "id": "owid_main_025",
+          "query": "In many countries, people breathe the cleanest air in centuries. What can the rest of the world learn from this? Air pollution tends to get worse before it gets better, but how can we accelerate this transition?",
+          "source_report_id": "owid_2025-02-17_In_many_countries,_people_breathe_the_cleanest_air"
+        },
+        {
+          "id": "owid_main_026",
+          "query": "What are the trade-offs between animal welfare and the environmental impact of meat? Eating meat with a lower carbon footprint often means killing more animals and treating them more poorly.",
+          "source_report_id": "owid_2024-06-10_What_are_the_trade-offs_between_animal_welfare_and"
+        },
+        {
+          "id": "owid_main_027",
+          "query": "Global Inequality of Opportunity Today’s global inequality of opportunity means that the good or bad luck of where you were born matters most for your living conditions. We look at how this chance factor is the strongest determinant of your standard of living, whether in life expectancy, income, or education.",
+          "source_report_id": "owid_2019-08-28_Global_Inequality_of_Opportunity_Today’s_global_in"
+        },
+        {
+          "id": "owid_main_028",
+          "query": "Childhood leukemia: how a deadly cancer became treatable Before the 1970s, most children affected by leukemia would quickly die from it. Now, most children in rich countries are cured.",
+          "source_report_id": "owid_2025-06-09_Childhood_leukemia_how_a_deadly_cancer_became_tre"
+        },
+        {
+          "id": "owid_main_029",
+          "query": "Ocean plastics: How much do rich countries contribute by shipping their waste overseas? Many countries ship plastic waste overseas. How much of the world’s waste is traded, and how big is its role in the pollution of our oceans?",
+          "source_report_id": "owid_2022-10-11_Ocean_plastics_How_much_do_rich_countries_contrib"
+        },
+        {
+          "id": "owid_main_030",
+          "query": "Do we only have 60 harvests left? Claims that the world has only 100, 60, or even 30 years of harvests left often hit the headlines. These claims are overblown, but soil erosion is a problem and we can do something about it.",
+          "source_report_id": "owid_2021-01-14_Do_we_only_have_60_harvests_left_Claims_that_the_"
+        },
+        {
+          "id": "owid_main_031",
+          "query": "Learning for our Millennium? The changing face of education access, quality and uptake in Ethiopia Understanding education challenges and progress in Ethiopia through the Young Lives Study.",
+          "source_report_id": "owid_2018-01-31_Learning_for_our_Millennium_The_changing_face_of_"
+        },
+        {
+          "id": "owid_main_032",
+          "query": "Emerging COVID-19 success story: Vietnam's commitment to containment Vietnam is one country which has responded well to the Coronavirus pandemic. How did they do so? In-country experts provide key insights.",
+          "source_report_id": "owid_2021-03-05_Emerging_COVID-19_success_story_Vietnam's_commitm"
+        },
+        {
+          "id": "owid_main_033",
+          "query": "Global deforestation peaked in the 1980s. Can we bring it to an end? There was a marked acceleration in deforestation in the 20th century. But, global deforestation peaked in the 1980s. Since then, it has slowed.",
+          "source_report_id": "owid_2021-02-19_Global_deforestation_peaked_in_the_1980s._Can_we_b"
+        },
+        {
+          "id": "owid_main_034",
+          "query": "More people care about climate change than you think The majority of people in every country support action on climate, but the public consistently underestimates this share.",
+          "source_report_id": "owid_2024-03-25_More_people_care_about_climate_change_than_you_thi"
+        },
+        {
+          "id": "owid_main_035",
+          "query": "Extreme poverty: How far have we come, and how far do we still have to go? The world has made immense progress against extreme poverty, but it is still the reality for almost one in ten people worldwide.",
+          "source_report_id": "owid_2021-11-22_Extreme_poverty_How_far_have_we_come,_and_how_far"
+        },
+        {
+          "id": "owid_main_036",
+          "query": "Is globalization an engine of economic development?",
+          "source_report_id": "owid_2017-08-01_Is_globalization_an_engine_of_economic_development"
+        },
+        {
+          "id": "owid_main_037",
+          "query": "Millions of children learn only very little. How can the world provide a better education to the next generation? Research suggests that many children — especially in the world’s poorest countries — learn only very little in school. What can we do to improve this?",
+          "source_report_id": "owid_2022-06-01_Millions_of_children_learn_only_very_little._How_c"
+        },
+        {
+          "id": "owid_main_038",
+          "query": "How will climate change affect crop yields in the future? Maize yields could see significant declines, but wheat could increase. Impacts across the world will be very different.",
+          "source_report_id": "owid_2024-10-14_How_will_climate_change_affect_crop_yields_in_the_"
+        },
+        {
+          "id": "owid_main_039",
+          "query": "Why is carbon pricing in some countries more successful than in others? Carbon pricing can be an effective way to reduce emissions. Why is it more successful in some countries?",
+          "source_report_id": "owid_2018-08-10_Why_is_carbon_pricing_in_some_countries_more_succe"
+        },
+        {
+          "id": "owid_main_040",
+          "query": "How do researchers study the prevalence of mental illnesses? Global data on mental health is essential to understand the scale and patterns of these illnesses, and how to reduce them. How do researchers collect this data, and how reliable is it?",
+          "source_report_id": "owid_2023-05-26_How_do_researchers_study_the_prevalence_of_mental_"
+        }
+      ]
+    },
+    "extend": {
+      "description": "10 additional OWID topics for extended evaluation",
+      "count": 10,
+      "queries": [
+        {
+          "id": "owid_extend_001",
+          "query": "The world has recently become less democratic Many more people have democratic rights than in the past. Some of this progress has recently been reversed.",
+          "source_report_id": "owid_2022-09-06_The_world_has_recently_become_less_democratic_Many"
+        },
+        {
+          "id": "owid_extend_002",
+          "query": "Are Facebook and other social media platforms bad for our well-being? What does the research tell us about the causal impact of social media use on our well-being?",
+          "source_report_id": "owid_2019-09-09_Are_Facebook_and_other_social_media_platforms_bad_"
+        },
+        {
+          "id": "owid_extend_003",
+          "query": "How do countries measure immigration, and how accurate is this data? Countries estimate how many people move in and out using censuses, surveys, and border records. How accurate are these numbers, and can they account for illegal migration?",
+          "source_report_id": "owid_2024-11-11_How_do_countries_measure_immigration,_and_how_accu"
+        },
+        {
+          "id": "owid_extend_004",
+          "query": "Foreign aid from the United States saved millions of lives each year For decades, these aid programs received bipartisan support and made a difference. Cutting them will cost lives.",
+          "source_report_id": "owid_2025-09-29_Foreign_aid_from_the_United_States_saved_millions_"
+        },
+        {
+          "id": "owid_extend_005",
+          "query": "There are now more than half a billion mobile money accounts in the world, mostly in Africa — here's why this matters Mobile money allows people without banks to securely transfer funds via text message, and its adoption is growing rapidly.",
+          "source_report_id": "owid_2025-07-07_There_are_now_more_than_half_a_billion_mobile_mone"
+        },
+        {
+          "id": "owid_extend_006",
+          "query": "Why do women live longer than men? Women tend to live longer than men in all countries — but the sex gap in life expectancy is not a constant.",
+          "source_report_id": "owid_2023-11-27_Why_do_women_live_longer_than_men_Women_tend_to_l"
+        },
+        {
+          "id": "owid_extend_007",
+          "query": "Why randomized controlled trials matter and the procedures that strengthen them Randomized controlled trials are a key tool to study cause and effect. Why do they matter and how do they work?",
+          "source_report_id": "owid_2022-02-10_Why_randomized_controlled_trials_matter_and_the_pr"
+        },
+        {
+          "id": "owid_extend_008",
+          "query": "Does the news reflect what we die from? What do Americans die from, and what do the New York Times, Washington Post, and Fox News report on?",
+          "source_report_id": "owid_2025-10-06_Does_the_news_reflect_what_we_die_from_What_do_Am"
+        },
+        {
+          "id": "owid_extend_009",
+          "query": "Depression is complicated — this is how our understanding of the condition has evolved over time Our understanding of depression has evolved over time, with wider screening for depression, new questionnaires, and better statistical tools.",
+          "source_report_id": "owid_2021-09-01_Depression_is_complicated_—_this_is_how_our_unders"
+        },
+        {
+          "id": "owid_extend_010",
+          "query": "The brief history of artificial intelligence: the world has changed fast — what might be next? Little is as important for the world’s future and our own lives as how this history continues.",
+          "source_report_id": "owid_2022-12-06_The_brief_history_of_artificial_intelligence_the_"
+        }
+      ]
+    }
+  },
+  "total_queries": 50
+}
