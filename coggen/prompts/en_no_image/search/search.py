@@ -21,6 +21,12 @@ def build_is_related_to_query_batch_prompt(batch, query):
     combined_contexts = ",\n".join(context_texts)
     
     # Build ID range description
+    id_list = ", ".join(str(gid) for gid in global_ids)
+    
+    prompt = f"""
+**Research Query:** {query}
+
+**Materials to judge:**
 [
 {combined_contexts}
 ]

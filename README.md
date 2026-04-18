@@ -373,6 +373,7 @@ If you find this work useful, please consider citing:
 @article{coggen2026,
   title={CogGen: Cognition-Inspired Deep Research Report Generation via Multi-Agent Recursive Framework},
   author={Tian, Kuo and Sun, Pengfei and Ding, Junran and Wu, Zhen and Dai, Xinyu},
+  booktitle = "Findings of the Association for Computational Linguistics: ACL 2026",
   year={2026},
 }
 ```
