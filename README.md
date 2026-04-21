@@ -16,8 +16,8 @@
 
 <br>
 
-[![ACL](https://img.shields.io/badge/ACL_2026-Findings-4b4b4b?style=for-the-badge)]()
-[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)]()
+[![ACL](https://img.shields.io/badge/ACL_2026-Findings-4b4b4b?style=for-the-badge)](https://arxiv.org/abs/2604.17072)
+[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.17072)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/tk1111/coggen-benchmark)
 [![Code](https://img.shields.io/badge/Code-GitHub-black?style=for-the-badge&logo=github)](https://github.com/NJUNLP/coggen)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
